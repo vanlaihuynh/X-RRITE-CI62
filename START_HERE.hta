@@ -1,0 +1,753 @@
+﻿<html>
+
+<head>
+<title>X-Rite Color iQC / Color iMatch version 9.7</title>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <hta:application id="iqc" applicationname="iqc" singleinstance="yes" icon="Application/iqc.ico" windowstate="normal" scroll="auto" navigable="yes" maximizeButton="no"/>
+  <script>
+    function resize()
+    {
+      var x = (screen.availWidth - 920) / 2;
+      var y = (screen.availHeight - 565) / 2;
+      window.self.resizeTo( 920, 565 );
+      window.self.moveTo( x, y );
+      window.self.navigate("#english");
+    }
+
+    function viewGuide( fileName )
+    {
+	var path;
+	path = unescape(document.location);
+	path = path.substring(8,path.lastIndexOf("/")+1);
+	fileName = path+fileName;
+      new ActiveXObject("Shell.Application")
+        .ShellExecute(fileName, "", "", "open", "1");
+    }
+
+    function runProgram()
+    {
+	var program;
+	var path;
+	path = unescape(document.location);
+	path = path.substring(8,path.lastIndexOf("/")+1);
+	program = path + "Application\\setup.exe";
+       new ActiveXObject("Shell.Application")
+        .ShellExecute( program, "", "", "open", "1");
+      window.self.close();
+    }
+  </script>
+</head>
+
+<style type="text/css">
+body {
+  background-color: #191c21;
+  overflow: hidden;
+}
+.H1 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 26px;
+  color: #000;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.H2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: bold;
+  color: #000;
+}
+.copy {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+.copylegal {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  color: #666;
+  text-align: center;
+  padding-top: 6px;
+  padding-right: 0px;
+  padding-bottom: 0px;
+  padding-left: 0px;
+  margin-top: 6px;
+}
+a:link {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  text-decoration: underline;
+  color: #0088BB;
+}
+a:visited {
+  color: #008EC4;
+}
+a:hover {
+  color: #00C157;
+}
+a:active {
+  color: #00E063;
+}
+.H3 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 19pt;
+  color: #000;
+  font-weight: bold;
+  text-decoration: underline;
+}
+.style1 {
+  text-align: center;
+}
+</style>
+<body onload="resize()">
+
+<a name="english"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Welcome to Color iQC 
+            / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Step 1:</span></td>
+            <td align="left" valign="top">
+            	<a href="" onclick="viewGuide('Docs\\Installation Guide V9 EN.pdf')">
+            		<strong>View the Installation Guide</strong>
+		</a>
+		<a>__________</a>
+            	<a href="" onclick="viewGuide('Docs\\Color iControl V9 online Installation.pdf')">
+            		<strong>View Online/Server Installation Guide</strong>
+		</a>
+	    </td>
+           </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Step 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>Install the Software</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="german"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Willkommen zu Color iQC / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">1. Schritt:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 DE.pdf')">
+            <strong>Installationsanleitung anzeigen</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">2. Schritt:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>Software installieren</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="french"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Bienvenue dans Color iQC / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Étape 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 FR.pdf')">
+            <strong>afficher le guide d'installation</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Étape 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>installer le logiciel</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="spanish"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Bienvenido a Color iQC / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Paso 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 ES.pdf')">
+            <strong>ver la guía de instalación</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Paso 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>instalar el software</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="italian"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Benvenuti a Color iQC / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Fase 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 IT.pdf')">
+            <strong>visualizzare la guida all'installazione</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Fase 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>installare il software</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="portuguese"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Bem-vindo(a) ao Color iQC / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Passo 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 PT.pdf')">
+            <strong>leia o Guia de Instalação</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">Passo 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>instale o aplicativo</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="schinese"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">欢迎使用 Color iQC / 
+            Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">步骤 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 CS.pdf')">
+            <strong>参阅安装指南</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">步骤 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>安装软件</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="tchinese"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1"><span lang="ZH-CN">
+            歡迎使用</span> Color iQC / Color iMatch</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">步驟 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 CT.pdf')">
+            <strong>參閱安裝指南</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">步驟 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>安裝軟件</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+<p></p>
+<a name="japanese"></a><br />
+<table align="center" cellpadding="0" cellspacing="0" style="width: 871px">
+  <tr>
+    <td align="left" valign="top">
+    <img src="Application/top.jpg" width="877" height="20" alt="top" /></td>
+  </tr>
+  <tr>
+    <td>
+    <table cellspacing="0" cellpadding="5" align="left">
+      <tr>
+        <td align="left" valign="top" bgcolor="#ffffff" style="width: 601px">
+        <table cellspacing="8" cellpadding="0" style="width: 699px">
+          <tr>
+            <td align="left" valign="top">&nbsp;</td>
+            <td align="left" valign="top"><span class="H1">Color iQC / Color iMatch の説明</span></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">ステップ 1:</span></td>
+            <td align="left" valign="top">
+            <a href="" onclick="viewGuide('Docs\\Installation Guide V9 JP.pdf')">
+            <strong>インストールガイドを表示</strong></a></td>
+          </tr>
+          <tr>
+            <td align="left" valign="top"><span class="H2">ステップ 2:</span></td>
+            <td align="left" valign="top">
+            <p><a href="" onclick="runProgram()"><strong>ソフトウェアをインストール</strong></a></p>
+            </td>
+          </tr>
+          <tr>
+            <td valign="top" colspan="2" class="style1">
+            <img src="Application/iControl.bmp" width="644" height="319" style="float: right"></td>
+          </tr>
+        </table>
+        </td>
+        <td width="158" align="left" valign="top" bgcolor="#ffffff">
+        <p><font face="Arial" size="3">
+        <img src="Application/logo.jpg" width="158" height="75" alt="X-Rite" /></font></p>
+        <table style="width: 100%" cellspacing="1" cellpadding="0">
+          <tr>
+            <td style="width: 82px"><a href="#english">English</a></td>
+            <td><a href="#portuguese">Português</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#german">Deutsch</a></td>
+            <td><a href="#schinese">简体中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#french">Français</a></td>
+            <td><a href="#tchinese">繁體中文</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#spanish">Español</a></td>
+            <td><a href="#japanese">日本語</a></td>
+          </tr>
+          <tr>
+            <td style="width: 82px"><a href="#italian">Italiano</a></td>
+            <td>&nbsp;</td>
+          </tr>
+        </table>
+      </tr>
+    </table>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+    <img src="Application/bottom.jpg" width="877" height="20" alt="bottom" />
+    <span class="copylegal">© 2013 X-Rite, Incorporated. All Rights Reserved.
+    </span></td>
+  </tr>
+</table>
+
+</body>
+
+</html>
